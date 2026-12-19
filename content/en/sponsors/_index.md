@@ -1,10 +1,7 @@
 ---
 title: "Our Sponsors"
-description: "The generosity of our sponsors it what keeps this event running"
+description: "The generosity of our sponsors is what keeps this event running"
 ---
-# Interested in sponsoring RGUHack27? 
-## Email [RGUHack@rgu.ac.uk](mailto:RGUHack@rgu.ac.uk)
-
 # What does my company get from sponsoring the hack?
 ## - Gold Sponsors:
 - Opportunity to set a innovative and creative challenge for participants

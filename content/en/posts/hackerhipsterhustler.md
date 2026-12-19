@@ -1,12 +1,12 @@
 ---
 title: "Hacker, Hipster, Hustler - which are you?"
 date: 2026-11-10
-description: "Find out which role your best suited to at the hack"
+description: "Find out which role you're best suited to at the hack"
 tags: ["welcome", "teams"]
 categories: ["team recommendations"]
 draft: false
 ---
-# Theres a role for everyone at RGUHack
+# There's a role for everyone at RGUHack
  
 ## The Hacker
 Do you love working with new tools and frameworks? Wanting to code right away? You will be responsible for turning dreams and wireframes into apps and websites, no matter how many bugs you encounter. Making sure that the team vision is materialised and (hopefully) running.

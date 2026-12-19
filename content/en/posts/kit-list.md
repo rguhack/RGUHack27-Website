@@ -30,4 +30,4 @@ You will not be able to spend every waking minute working on your prototype. Tak
 Don't forget your laptop and charger! They are definitely THE  most important item needed at a hackathon. How else will you show off your incredible skills and ideas without them?
 
 > Created by
-> #### Abigial Smith (Comms & Engagement Lead)
+> #### Abigail Smith (Comms & Engagement Lead)
